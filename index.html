@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!-- Student Name: LeRon Jenkins File Name: index.html Date: 12/6/2026-->
+<html lang="en">
+<head>
+    <title>Home | Petals &amp; Skylines</title>
+    <meta charset="utf-8">
+    <meta name="description" content="Petals & Skylines is a photo journal of flowers, trees, and the Cleveland skyline.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Skip to Content Link -->
+<a class="skip" href="#content">Skip to Content</a>
+
+    <!-- Mobile Nav -->
+    <nav class="mobile-nav">
+        <div id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="watch-listen.html">Watch &amp; Listen</a>
+            <a href="bloom-guide.html">Bloom Guide</a>
+            <a href="about.html">About Me</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <a class="nav-icon" onclick="hamburger()" href="javascript:void(0)">
+            <div id="icon">&#9776;</div>
+        </a>
+    </nav>
+
+    <div id="wrapper">
+        <header>
+            <div id="title">
+                <h1>&#127800; Petals &amp; Skylines</h1>
+                <h3>Flowers, trees, and the Cleveland skyline</h3>
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="watch-listen.html">Watch &amp; Listen</a></li>
+                <li><a href="bloom-guide.html">Bloom Guide</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div id="hero">
+            <video autoplay muted loop playsinline poster="images/video-poster.jpg">
+                <source src="video/pink-flowers.mp4" type="video/mp4">
+                <source src="video/pink-flowers.webm" type="video/webm">
+                Your browser does not support the video element.
+            </video>
+        </div>
+
+        <!-- Use the main area to add the main content to the webpage -->
+        <main id="content">
+            <h2>Spring Color, Lake Views, and a City Skyline</h2>
+
+            <p>Welcome to Petals &amp; Skylines, my photo journal from Northeast Ohio and beyond. I took these pictures while walking through gardens, museum grounds, and along Lake Erie.</p>
+
+            <div id="feature">
+                <img class="round" src="images/magnolia.jpg" alt="Pink magnolia tree behind a bronze statue and white marble wall">
+
+                <div>
+                    <h3>Featured Photo: Magnolia in Bloom</h3>
+
+                    <p>A giant magnolia tree opens up behind a bronze statue near the Cleveland Museum of Art. The pink petals against the blue sky are the reason I started this site.</p>
+
+                    <p><a class="link" href="gallery.html">See the whole gallery</a></p>
+                </div>
+            </div>
+
+            <h3>Explore the site:</h3>
+
+            <ul>
+                <li><a class="link" href="gallery.html">Gallery</a> - six photos with captions</li>
+                <li><a class="link" href="watch-listen.html">Watch &amp; Listen</a> - a flower field video and a short chime clip</li>
+                <li><a class="link" href="bloom-guide.html">Bloom Guide</a> - when the flowers in my photos bloom</li>
+                <li><a class="link" href="about.html">About Me</a> - why I made this site</li>
+                <li><a class="link" href="contact.html">Contact</a> - send me a message</li>
+            </ul>
+        </main>
+
+        <footer>
+            <div class="copyright">
+                <p>&copy; Copyright 2026. All Rights Reserved.</p>
+                <p>Photos by LeRon Jenkins. Video clips from Vecteezy.</p>
+            </div>
+
+            <div class="links">
+                <p><a href="https://www.clevelandart.org" target="_blank">Cleveland Museum of Art</a></p>
+                <p><a href="https://www.clevelandmetroparks.com" target="_blank">Cleveland Metroparks</a></p>
+            </div>
+        </footer>
+    </div>
+    <script src="scripts/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!-- Student Name: LeRon Jenkins File Name: contact.html Date: 12/6/2026-->
+<html lang="en">
+<head>
+    <title>Contact | Petals &amp; Skylines</title>
+    <meta charset="utf-8">
+    <meta name="description" content="Send a message to Petals & Skylines.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Skip to Content Link -->
+<a class="skip" href="#content">Skip to Content</a>
+
+    <!-- Mobile Nav -->
+    <nav class="mobile-nav">
+        <div id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="watch-listen.html">Watch &amp; Listen</a>
+            <a href="bloom-guide.html">Bloom Guide</a>
+            <a href="about.html">About Me</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <a class="nav-icon" onclick="hamburger()" href="javascript:void(0)">
+            <div id="icon">&#9776;</div>
+        </a>
+    </nav>
+
+    <div id="wrapper">
+        <header>
+            <div id="title">
+                <h1>&#127800; Petals &amp; Skylines</h1>
+                <h3>Flowers, trees, and the Cleveland skyline</h3>
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="watch-listen.html">Watch &amp; Listen</a></li>
+                <li><a href="bloom-guide.html">Bloom Guide</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Use the main area to add the main content to the webpage -->
+        <main id="content">
+            <div id="form">
+                <h2>Complete the form below and I will contact you soon.</h2>
+
+                <form class="form-grid">
+                    <!-- Start Form -->
+                    <fieldset>
+                        <legend>Contact Information</legend>
+
+                        <label for="fName">First Name:</label>
+                        <input type="text" name="fName" id="fName">
+
+                        <label for="lName">Last Name:</label>
+                        <input type="text" name="lName" id="lName">
+
+                        <label for="email">Email:</label>
+                        <input type="email" name="email" id="email">
+
+                        <label for="favorite">Favorite Photo:</label>
+                        <select name="favorite" id="favorite">
+                            <option value="skyline">Cleveland skyline</option>
+                            <option value="magnolia">Magnolia and statue</option>
+                            <option value="zinnia">Pink zinnia</option>
+                            <option value="redbud">Redbud blossoms</option>
+                            <option value="palms">Palm trees</option>
+                            <option value="roses">Lavender roses</option>
+                        </select>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Additional Information</legend>
+
+                        <p>How did you find this site?</p>
+
+                        <label for="class">
+                            <input type="radio" name="found" id="class" value="Class">
+                            Class
+                        </label>
+
+                        <label for="friend">
+                            <input type="radio" name="found" id="friend" value="A friend">
+                            A friend
+                        </label>
+
+                        <label for="search">
+                            <input type="radio" name="found" id="search" value="Online search">
+                            Online search
+                        </label>
+
+                        <label for="message">What would you like to tell me?</label>
+                        <textarea name="message" id="message" rows="5" cols="35"></textarea>
+                    </fieldset>
+
+                    <input type="submit" id="submit" value="Submit" class="btn">
+                </form>
+            </div>
+        </main>
+
+        <footer>
+            <div class="copyright">
+                <p>&copy; Copyright 2026. All Rights Reserved.</p>
+                <p>Photos by LeRon Jenkins. Video clips from Vecteezy.</p>
+            </div>
+
+            <div class="links">
+                <p><a href="https://www.clevelandart.org" target="_blank">Cleveland Museum of Art</a></p>
+                <p><a href="https://www.clevelandmetroparks.com" target="_blank">Cleveland Metroparks</a></p>
+            </div>
+        </footer>
+    </div>
+    <script src="scripts/script.js"></script>
+</body>
+</html>
